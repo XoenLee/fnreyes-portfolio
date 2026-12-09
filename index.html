@@ -8,460 +8,365 @@
     <title>FNR - Portfolio</title>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logoName">
-                <img class="logo" src="images/fnreyesLogo.png" alt="fnreyesLogo">
-            </div>
-            <ul>
-                <li>
-                    <a href="#home" onclick="smoothScroll('home')">Home</a>
-                </li>
-                <li>
-                    <a href="#portfolio" onclick="smoothScroll('portfolio')">Projects</a>
-                </li>
-                <li>
-                    <a href="#contact" onclick="smoothScroll('contact')">Contact</a>
-                </li>
-                <!-- <li class="hamburger">
-                    <a href="#">
-                        <div class="bar"></div>
-                    </a>
-                </li> -->
-            </ul>
-        </nav>
+    <header class="site-header">
+        <div class="site-grid header-layout">
+            <a class="site-brand" href="#home" aria-label="Frederick Reyes home">
+                <img src="images/fnreyesLogo.png" alt="" width="1970" height="1603">
+            </a>
+            <nav aria-label="Primary">
+                <ul class="site-nav">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#portfolio">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main id="home">
-        <img src="images/Crystals/blurredCrystals.png" data-speedx="0.12" data-speedy="0.14" class="parallax blurredCrystals">
-        <img src="images/Crystals/darkCrystals.png" data-speedx="0.10" data-speedy="0.12" class="parallax darkCrystals">
-        <img src="images/Crystals/lightCrystals.png" data-speedx="0.06" data-speedy="0.08" class="parallax lightCrystals">
-        <img src="images/Crystals/lineCrystals2.png" data-speedx="0.04" data-speedy="0.06" class="parallax lineCrystals">
-        <div class="text heroSection">
-            <h4>HI THERE!</h4>
-            <h2>I'm Frederick</h2>
-            <h3>A Graphic Designer <br> & a Front-End Developer<span>.</span></h3>
-            <hr>
-            <div class="icon-links">
-                <a href="https://www.linkedin.com/in/frednreyes" target="_blank">
-                    <i class="fa-brands fa-linkedin fa-lg"></i></a>
-                <a href="https://www.facebook.com/frozenrippledesigns" target="_blank">
-                    <i class="fa-brands fa-facebook fa-lg"></i></a>
-                <a href="https://www.facebook.com/" target="_blank">
-                    <i class="fa-brands fa-behance fa-lg"></i></a>
-                <a href="https://www.instagram.com/frednreyes" target="_blank">
-                    <i class="fa-brands fa-instagram fa-lg"></i></a>
+        <div class="site-grid hero-layout">
+            <div class="hero-content">
+                <p class="hero-greeting">HELLO, I'M</p>
+                <h1>Frederick.</h1>
+                <p class="hero-role">Web Developer &amp; Designer</p>
+                <p class="hero-description">Building websites with purpose, precision, and creativity.</p>
+                <div class="hero-actions">
+                    <a class="hero-projects" href="#portfolio">
+                        Explore my work <span class="hero-projects-arrow" aria-hidden="true"></span>
+                    </a>
+                    <a class="hero-contact" href="#contact">Get in touch</a>
+                </div>
+                <!-- Font Awesome Free 6.7.2 by Fonticons, Inc. (CC BY 4.0) https://fontawesome.com/license/free -->
+                <ul class="hero-socials" aria-label="Social profiles">
+                    <li><a href="https://www.linkedin.com/in/frednreyes" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+                            <path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/>
+                        </svg>
+                    </a></li>
+                    <li><a href="https://www.facebook.com/frozenrippledesigns" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg viewBox="0 0 512 512" aria-hidden="true" focusable="false">
+                            <path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/>
+                        </svg>
+                    </a></li>
+                    <li><a href="https://www.behance.net/fnreyes/" target="_blank" rel="noopener" aria-label="Behance">
+                        <svg viewBox="0 0 576 512" aria-hidden="true" focusable="false">
+                            <path d="M232 237.2c31.8-15.2 48.4-38.2 48.4-74 0-70.6-52.6-87.8-113.3-87.8H0v354.4h171.8c64.4 0 124.9-30.9 124.9-102.9 0-44.5-21.1-77.4-64.7-89.7zM77.9 135.9H151c28.1 0 53.4 7.9 53.4 40.5 0 30.1-19.7 42.2-47.5 42.2h-79v-82.7zm83.3 233.7H77.9V272h84.9c34.3 0 56 14.3 56 50.6 0 35.8-25.9 47-57.6 47zm358.5-240.7H376V94h143.7v34.9zM576 305.2c0-75.9-44.4-139.2-124.9-139.2-78.2 0-131.3 58.8-131.3 135.8 0 79.9 50.3 134.7 131.3 134.7 61.3 0 101-27.6 120.1-86.3H509c-6.7 21.9-34.3 33.5-55.7 33.5-41.3 0-63-24.2-63-65.3h185.1c.3-4.2.6-8.7.6-13.2zM390.4 274c2.3-33.7 24.7-54.8 58.5-54.8 35.4 0 53.2 20.8 56.2 54.8H390.4z"/>
+                        </svg>
+                    </a></li>
+                    <li><a href="https://www.instagram.com/frednreyes" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+                            <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/>
+                        </svg>
+                    </a></li>
+                </ul>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-crystals" aria-hidden="true">
+                    <img src="images/Crystals/blurredCrystals.png" alt="" data-speedx="0.12" data-speedy="0.14" class="parallax blurredCrystals">
+                    <img src="images/Crystals/darkCrystals.png" alt="" data-speedx="0.10" data-speedy="0.12" class="parallax darkCrystals">
+                    <img src="images/Crystals/lightCrystals.png" alt="" data-speedx="0.06" data-speedy="0.08" class="parallax lightCrystals">
+                    <img src="images/Crystals/lineCrystals2.png" alt="" data-speedx="0.04" data-speedy="0.06" class="parallax lineCrystals">
+                </div>
+                <img class="hero-portrait" src="images/fred-portrait.png" alt="Portrait of Frederick Reyes" width="1122" height="1402" fetchpriority="high">
             </div>
         </div>
     </main>
 
     
-    <section id="about">
-        <div class="section-about">
-            <p class="section-text">Get To Know More</p>
-            <h2 class="section-header">What I'm Great At</h2>
-            <div class="details-container">
-                <p class="details">
-                    As a passionate and versatile professional, I have honed my skills in the dynamic worlds of Graphic Design and Front-End Development. With a rich background in both disciplines, I bring a unique perspective to every project. My journey in these fields has been marked by a dedication to crafting visually appealing and user-friendly solutions. I take pride in combining the art of design with the precision of development to create captivating and functional digital experiences.
-                    
-                    <br>
-                    <br>
-                    Feel free to check out my work or connect below:
-                    <br>
-                </p>
-            </div>
-            
-            <div class="cards-container">
-                <div class="cards-column-set-1">
-                    <div class="cards-column-1">
-                        <div class="card card-fb">
-                            <a href="https://www.facebook.com/frozenrippledesigns" target="_blank">
-                                <i class="fa-brands fa-facebook fa-lg"></i>
-                                <h2 class="card-title">Facebook</h2>
-                            </a>
-                        </div>
-                        <div class="card card-linkedin">
-                            <a href="https://www.linkedin.com/in/frednreyes/" target="_blank">
-                                <i class="fa-brands fa-linkedin fa-lg"></i>
-                                <h2 class="card-title">LinkedIn</h2>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="cards-column-2">
-                        <div class="card card-behance">
-                            <a href="https://www.behance.net/fnreyes/" target="_blank">
-                                <i class="fa-brands fa-behance fa-lg"></i>
-                                <h2 class="card-title">Behance</h2>
-                            </a>
-                        </div>
-                        <div class="card card-insta">
-                            <a href="https://www.instagram.com/frednreyes" target="_blank">
-                                <i class="fa-brands fa-instagram fa-lg"></i>
-                                <h2 class="card-title">Instagram</h2>
-                            </a>
-                        </div>
-                    </div>
+    <section id="about" aria-labelledby="about-title">
+        <div class="site-grid about-layout">
+            <div class="about-intro">
+                <p class="about-kicker">ABOUT ME</p>
+                <h2 id="about-title">Where design meets development.</h2>
+                <div class="about-copy">
+                    <p>I'm a web developer with over five years of experience combining creative design, technical development, and website optimization.</p>
+                    <p>My background in graphic design allows me to approach development with an eye for detail, usability, and visual consistency.</p>
                 </div>
+                <p class="about-experience"><strong>5+</strong> Years of experience.</p>
             </div>
+            <ol class="about-expertise" role="list">
+                <li>
+                    <h3><span aria-hidden="true">01 /</span> Web Development</h3>
+                    <p>WordPress, PHP, JavaScript, HTML, CSS, React, ACF</p>
+                </li>
+                <li>
+                    <h3><span aria-hidden="true">02 /</span> UI &amp; Graphic Design</h3>
+                    <p>Figma, Photoshop, Illustrator, Adobe XD</p>
+                </li>
+                <li>
+                    <h3><span aria-hidden="true">03 /</span> Performance &amp; SEO</h3>
+                    <p>Core Web Vitals, technical SEO, PageSpeed optimization</p>
+                </li>
+                <li>
+                    <h3><span aria-hidden="true">04 /</span> Website Management</h3>
+                    <p>Hosting, integrations, maintenance, troubleshooting</p>
+                </li>
+            </ol>
         </div>
     </section>
 
     <section id="portfolio">
         <div id="project-gallery">
-
-            <div class="project-section-header">
-                <p class="section-text">PORTFOLIO</p>
-                <h2 class="section-header">Project Gallery</h2>
-                <div class="details-container">
-                    <p>Explore a selection of my previous projects and client collaborations. For additional examples and a deeper dive into my work, feel free to visit the provided links or check out my social media profiles.</p>
+            <div class="site-grid graphic-showcase" role="region" aria-labelledby="graphic-title">
+                <div class="graphic-intro">
+                    <div>
+                        <p class="graphic-eyebrow">SELECTED WORK</p>
+                        <h2 id="graphic-title">Graphic Design.</h2>
+                        <p class="graphic-summary">A selection of client projects, brand identities and visual design work.</p>
+                    </div>
+                    <nav class="graphic-nav" aria-label="Graphic design">
+                        <a href="#graphic-client-work">Client Work</a>
+                        <a href="#section-gallery-4">Logo Design</a>
+                        <a href="#graphic-poster-design">Poster Design</a>
+                    </nav>
                 </div>
-            </div>
 
-            <div class="project-categ-1">
-                <div class="project-section-nav">
-                    <div class="project-categ">
-                        <p class="graphic-design">
-                            Graphic Designing
-                        </p>
-                        <div class="client-nav-container">
-                            <ul class="graphic-design-clients">
-                                <li class="section-gallery-nav-1"><a href="#section-gallery-1" data-index="0">Client #1</a></li>
-                                <li class="section-gallery-nav-1"><a href="#section-gallery-2" data-index="1">Client #2</a></li>
-                            </ul>
+                <div class="graphic-group" id="graphic-client-work">
+                    <h3 class="graphic-group-title">Client Work</h3>
+                    <article class="graphic-client" id="section-gallery-1" aria-labelledby="section-gallery-1-title">
+                        <div class="graphic-client-heading">
+                            <h4 id="section-gallery-1-title">Z Sonic Technologies</h4>
+                            <img class="graphic-mark" src="images/soniclogo.png" alt="" width="1000" height="1000" loading="lazy" decoding="async">
                         </div>
-                    </div>
-                </div>
-
-                <div id="section-gallery-1" class="section-gallery section-visible">
-
-                    <div class="section-container">
-                        <h3>Z Sonic Technologies</h3>
-                        <p> </p>
-                    </div>
-                    <div class="slider-container">
-                        
-                        <div class="slider slider1">
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/soniclogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/5.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/soniclogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/6.png" alt="Image 1">
-                            </div>
-                            <div class="image-container square active">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/soniclogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/10.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/soniclogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/3.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/soniclogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/4.png" alt="Image 1">
-                            </div>
+                        <figure class="graphic-art graphic-feature">
+                            <a href="images/10.png" aria-label="View original: M.2 NVMe SSD">
+                                <img src="images/graphic-previews/z-sonic-m2-nvme-ssd.webp" alt="Z Sonic M.2 NVMe SSD advertisement" width="1600" height="1223" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>M.2 NVMe SSD</figcaption>
+                        </figure>
+                        <div class="graphic-grid graphic-client-grid">
+                            <figure class="graphic-art">
+                                <a href="images/5.png" aria-label="View original: 512 GB M.2 SSD">
+                                    <img src="images/graphic-previews/z-sonic-m2-512gb-ssd.webp" alt="Z Sonic 512 GB M.2 NVMe SSD advertisement" width="1200" height="918" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>512 GB M.2 SSD</figcaption>
+                            </figure>
+                            <figure class="graphic-art">
+                                <a href="images/6.png" aria-label="View original: 3D NAND solid-state drive">
+                                    <img src="images/graphic-previews/z-sonic-3d-nand-ssd.webp" alt="Z Sonic 3D NAND solid-state drive advertisement" width="1200" height="918" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>3D NAND solid-state drive</figcaption>
+                            </figure>
+                            <figure class="graphic-art">
+                                <a href="images/3.png" aria-label="View original: DDR4 RAM">
+                                    <img src="images/graphic-previews/z-sonic-ddr4-ram.webp" alt="Z Sonic high-performance DDR4 RAM advertisement" width="1200" height="918" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>DDR4 RAM</figcaption>
+                            </figure>
+                            <figure class="graphic-art">
+                                <a href="images/4.png" aria-label="View original: Knuckles DDR4 RAM">
+                                    <img src="images/graphic-previews/z-sonic-knuckles-ram.webp" alt="Z Sonic Knuckles DDR4 RAM advertisement" width="1200" height="918" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>Knuckles DDR4 RAM</figcaption>
+                            </figure>
                         </div>
-                    </div>
-                </div>
-
-                <div id="section-gallery-2" class="section-gallery">
-                    <div class="section-container">
-                        <h3>Ichthus Technology</h3>
-                        <p> </p>
-                    </div>
-                    <div class="slider-container">
-                        <div class="slider slider2">
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/Ichthus/ichthuslogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Ichthus/2.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/Ichthus/ichthuslogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Ichthus/3.png" alt="Image 1">
-                            </div>
-                            <div class="image-container square active">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/Ichthus/ichthuslogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Ichthus/1.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/Ichthus/ichthuslogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Ichthus/4.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo" src="images/Ichthus/ichthuslogo.png" alt="client logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Ichthus/5.png" alt="Image 1">
-                            </div>
+                    </article>
+                    <article class="graphic-client" id="section-gallery-2" aria-labelledby="section-gallery-2-title">
+                        <div class="graphic-client-heading">
+                            <h4 id="section-gallery-2-title">Ichthus Technology</h4>
+                            <img class="graphic-mark" src="images/Ichthus/ichthuslogo.png" alt="" width="3600" height="3600" loading="lazy" decoding="async">
                         </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-categ-2">
-                <div class="project-section-nav-2">
-                    <div class="project-categ">
-                        <p class="graphic-design">
-                            Logo Designing
-                        </p>
-                    </div>
-                </div>
-
-                <div id="section-gallery-4" class="section-gallery section-visible">
-
-                    <div class="section-container">
-                        <h3>Logos for past clients.</h3>
-                        <p>Unlocking the essence of brand identity through compelling logos. This curated selection showcases my passion for precision and innovation in logo design. Each logo is a visual signature, meticulously crafted to convey a brand's unique story and make a lasting impact.</p>
-                    </div>
-                    <div class="slider-container">
-                        
-                        <div class="slider slider4">
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Logos/grandmakhorz.PNG" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Logos/zeusemblem.png" alt="Image 1">
-                            </div>
-                            <div class="image-container square active">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Logos/sonic.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Logos/ichthuslogo002.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/Logos/milktea-logo.png" alt="Image 1">
-                            </div>
+                        <figure class="graphic-art graphic-feature">
+                            <a href="images/Ichthus/4.png" aria-label="View original: VZION 24-inch monitor">
+                                <img src="images/graphic-previews/ichthus-vzion-24-1080p-monitor.webp" alt="VZION 24-inch 1080p monitor advertisement with magenta gaming artwork" width="940" height="788" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>VZION 24-inch monitor</figcaption>
+                        </figure>
+                        <div class="graphic-grid graphic-client-grid">
+                            <figure class="graphic-art">
+                                <a href="images/Ichthus/2.png" aria-label="View original: VZION 19-inch monitor">
+                                    <img src="images/graphic-previews/ichthus-vzion-19-game-display.webp" alt="VZION 19-inch monitor advertisement featuring the word GAME" width="940" height="788" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>VZION 19-inch monitor</figcaption>
+                            </figure>
+                            <figure class="graphic-art">
+                                <a href="images/Ichthus/3.png" aria-label="View original: VZION esports monitor">
+                                    <img src="images/graphic-previews/ichthus-vzion-19-esports-display.webp" alt="VZION 19-inch monitor advertisement with blue esports artwork" width="940" height="788" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>VZION esports monitor</figcaption>
+                            </figure>
+                            <figure class="graphic-art">
+                                <a href="images/Ichthus/1.png" aria-label="View original: Industry partners">
+                                    <img src="images/graphic-previews/ichthus-industry-partners.webp" alt="Ichthus Technology industry partners graphic" width="1200" height="1200" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>Industry partners</figcaption>
+                            </figure>
+                            <figure class="graphic-art">
+                                <a href="images/Ichthus/5.png" aria-label="View original: VZION fantasy monitor artwork">
+                                    <img src="images/graphic-previews/ichthus-vzion-24-fantasy-display.webp" alt="VZION 24-inch 1080p monitor advertisement with fantasy game artwork" width="940" height="788" loading="lazy" decoding="async">
+                                </a>
+                                <figcaption>VZION fantasy monitor artwork</figcaption>
+                            </figure>
                         </div>
+                    </article>
+                </div>
+
+                <div class="graphic-group" id="section-gallery-4">
+                    <h3 class="graphic-group-title">Logo Design</h3>
+                    <div class="graphic-grid graphic-logo-grid">
+                        <figure class="graphic-art graphic-logo">
+                            <a href="images/Logos/grandmakhorz.PNG" aria-label="View original: Grandma Khorz">
+                                <img src="images/graphic-previews/grandma-khorz-logo.webp" alt="Grandma Khorz Delicacies logo with a colorful food illustration" width="700" height="699" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Grandma Khorz</figcaption>
+                        </figure>
+                        <figure class="graphic-art graphic-logo">
+                            <a href="images/Logos/zeusemblem.png" aria-label="View original: Zeus">
+                                <img src="images/graphic-previews/zeus-logo.webp" alt="Zeus logo with a gold fist emblem on a purple background" width="700" height="700" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Zeus</figcaption>
+                        </figure>
+                        <figure class="graphic-art graphic-logo">
+                            <a href="images/Logos/sonic.png" aria-label="View original: Z Sonic">
+                                <img src="images/graphic-previews/z-sonic-logo.webp" alt="Z Sonic logo with a silver emblem and dark wordmark" width="850" height="748" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Z Sonic</figcaption>
+                        </figure>
+                        <figure class="graphic-art graphic-logo graphic-logo--slate">
+                            <a href="images/Logos/ichthuslogo002.png" aria-label="View original: Ichthus Technology">
+                                <img src="images/graphic-previews/ichthus-technology-logo.webp" alt="Ichthus Technology orange wordmark with a curved emblem" width="850" height="850" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Ichthus Technology</figcaption>
+                        </figure>
+                        <figure class="graphic-art graphic-logo">
+                            <a href="images/Logos/milktea-logo.png" aria-label="View original: Baby Tea">
+                                <img src="images/graphic-previews/baby-tea-logo.webp" alt="Baby Tea logo with an illustrated milk tea cup" width="700" height="656" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Baby Tea</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="graphic-group" id="graphic-poster-design">
+                    <h3 class="graphic-group-title">Poster Design</h3>
+                    <div class="graphic-grid graphic-poster-portraits">
+                        <figure class="graphic-art">
+                            <a href="images/SamplePosters/BeoPlay.png" aria-label="View original: Beoplay H95">
+                                <img src="images/graphic-previews/beoplay-h95-poster.webp" alt="Beoplay H95 poster with black headphones on a dark background" width="778" height="1100" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Beoplay H95</figcaption>
+                        </figure>
+                        <figure class="graphic-art">
+                            <a href="images/SamplePosters/it.png" aria-label="View original: IT">
+                                <img src="images/graphic-previews/it-film-poster.webp" alt="IT film poster with a red balloon against a dark wooded scene" width="778" height="1100" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>IT</figcaption>
+                        </figure>
+                        <figure class="graphic-art">
+                            <a href="images/SamplePosters/shoes.png" aria-label="View original: NOCTA Hot Step Air Terra">
+                                <img src="images/graphic-previews/nocta-hot-step-poster.webp" alt="NOCTA Hot Step Air Terra poster with a black sneaker on a gold background" width="778" height="1100" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>NOCTA Hot Step Air Terra</figcaption>
+                        </figure>
+                    </div>
+                    <div class="graphic-grid graphic-poster-mixed">
+                        <figure class="graphic-art">
+                            <a href="images/SamplePosters/gourmetBurger.png" aria-label="View original: Gourmet Creations">
+                                <img src="images/graphic-previews/gourmet-burger-poster.webp" alt="Gourmet Creations burger poster with red and yellow typography" width="1200" height="1200" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Gourmet Creations</figcaption>
+                        </figure>
+                        <figure class="graphic-art">
+                            <a href="images/SamplePosters/Mabuhej.png" aria-label="View original: Mabuhej Fikastivals">
+                                <img src="images/graphic-previews/mabuhej-fikastivals-poster.webp" alt="Mabuhej Fikastivals poster with colorful festival photos" width="1500" height="844" loading="lazy" decoding="async">
+                            </a>
+                            <figcaption>Mabuhej Fikastivals</figcaption>
+                        </figure>
                     </div>
                 </div>
             </div>
 
-            <div class="project-categ-4">
-                <div class="project-section-nav">
-                    <div class="project-categ">
-                        <p class="graphic-design">
-                            Sample Poster Designs
-                        </p>
-                    </div>
+            <div class="site-grid web-showcase" id="section-gallery-7" role="region" aria-labelledby="web-title">
+                <div class="web-intro">
+                    <p class="web-eyebrow">SELECTED WORK</p>
+                    <h2 id="web-title">Website Development.</h2>
+                    <p class="web-summary">A selection of websites I've developed, maintained, and optimized.</p>
                 </div>
 
-                <div id="section-gallery-4" class="section-gallery section-visible">
-
-                    <div class="section-container">
-                        <h3>Poster Designs.</h3>
-                        <p>Exploring the art of visual storytelling through vibrant compositions and creative concepts. Dive into a collection of my crafted poster designs—an expressive journey where each piece is a canvas for honing my design skills and pushing the boundaries of creativity.</p>
-                    </div>
-                    <div class="slider-container">
-                        
-                        <div class="slider slider4">
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/SamplePosters/BeoPlay.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/SamplePosters/gourmetBurger.png" alt="Image 1">
-                            </div>
-                            <div class="image-container square active">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/SamplePosters/it.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/SamplePosters/Mabuhej.png" alt="Image 1">
-                            </div>
-                            <div class="image-container oblong">
-                                <div class="image-overlay">
-                                    <div class="overlay-logo">
-                                        <img class="client-logo">
-                                    </div>
-                                    <div class="overlay-text">Client Work Highlights.</div>
-                                </div>
-                                <img class="image-original" src="images/SamplePosters/shoes.png" alt="Image 1">
-                            </div>
+                <div class="web-projects">
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/TA-snip.PNG" alt="TechAbility website screenshot" width="1325" height="641" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">01 /</span> Technology consulting</p>
+                            <h3>TechAbility</h3>
+                            <p class="web-description">Redesigned and developed a technology consulting website using Divi 5, focusing on responsive layouts, consistent visual identity, usability, and service page development.</p>
+                            <p class="web-tech"><strong>Technologies</strong> WordPress, Divi 5, CSS, Responsive Development</p>
+                            <a class="web-link" href="https://techability.net.au/" aria-label="Visit Website: TechAbility">Visit Website <span aria-hidden="true">&nearr;</span></a>
                         </div>
-                    </div>
+                    </article>
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/ppg-snip.PNG" alt="Pampanga Property Guide website screenshot" width="1496" height="654" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">02 /</span> Real estate</p>
+                            <h3>Pampanga Property Guide</h3>
+                            <p class="web-description">Redesigned a real estate platform with custom Elementor widgets, dynamic property listings, ACF-powered content architecture, AJAX property filtering, and CRM integrations.</p>
+                            <p class="web-tech"><strong>Technologies</strong> WordPress, Elementor, ACF, PHP, JavaScript, AJAX, GoHighLevel</p>
+                            <a class="web-link" href="https://pampangapropertyguide.com" aria-label="Visit Website: Pampanga Property Guide">Visit Website <span aria-hidden="true">&nearr;</span></a>
+                        </div>
+                    </article>
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/mediafast-contact.png" alt="MediaFast contact page screenshot" width="1860" height="826" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">03 /</span> Website Development &amp; Optimization</p>
+                            <h3>MediaFast</h3>
+                            <p class="web-description">Maintained and enhanced a custom WordPress website, developing features, resolving technical issues, optimizing website performance, and improving lead tracking and third-party integrations.</p>
+                            <p class="web-tech"><strong>Technologies</strong> WordPress, PHP, ACF, JavaScript, Core Web Vitals, GTM, WhatConverts, Calendly</p>
+                            <a class="web-link" href="https://www.mediafast.com/" aria-label="Visit Website: MediaFast">Visit Website <span aria-hidden="true">&nearr;</span></a>
+                        </div>
+                    </article>
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/YLS-snip.PNG" alt="Youth Legal Service website screenshot" width="1906" height="964" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">04 /</span> Nonprofit legal services</p>
+                            <h3>Youth Legal Service</h3>
+                            <p class="web-description">Developed a website for a nonprofit providing free legal services to children and young people across Western Australia.</p>
+                            <a class="web-link" href="https://youthlegalserviceinc.com.au" aria-label="Visit Website: Youth Legal Service">Visit Website <span aria-hidden="true">&nearr;</span></a>
+                        </div>
+                    </article>
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/restoreh20-snip.PNG" alt="H2O Restoration website screenshot" width="921" height="676" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">05 /</span> Disaster recovery</p>
+                            <h3>H2O Restoration</h3>
+                            <p class="web-description">Website for a restoration company offering water damage restoration, fire damage restoration, and mold remediation.</p>
+                            <a class="web-link" href="https://restoreh2o.net/" aria-label="Visit Website: H2O Restoration">Visit Website <span aria-hidden="true">&nearr;</span></a>
+                        </div>
+                    </article>
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/weddingwebsite-snip.PNG" alt="Wedding Website website screenshot" width="1849" height="976" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">06 /</span> Personal wedding website</p>
+                            <h3>Wedding Website</h3>
+                            <p class="web-description">A personal wedding website that shares our story and helps guests RSVP.</p>
+                            <a class="web-link" href="https://bit.ly/FnMWedding" aria-label="Visit Website: Wedding Website">Visit Website <span aria-hidden="true">&nearr;</span></a>
+                        </div>
+                    </article>
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/SocialCode.PNG" alt="SocialCode website screenshot" width="1866" height="913" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">07 /</span> Digital marketing</p>
+                            <h3>SocialCode</h3>
+                            <p class="web-description">Website for a digital marketing company that helps businesses generate leads and increase online sales.</p>
+                            <p class="web-note">The live website has undergone changes since my involvement.</p>
+                            <a class="web-link" href="https://socialcode.net" aria-label="Visit Website: SocialCode">Visit Website <span aria-hidden="true">&nearr;</span></a>
+                        </div>
+                    </article>
+                    <article class="web-project">
+                        <img class="web-screenshot" src="images/mcasia-snip.PNG" alt="McAsia Food Corporation website screenshot" width="1855" height="970" loading="lazy" decoding="async">
+                        <div class="web-project-copy">
+                            <p class="web-category"><span class="web-project-number" aria-hidden="true">08 /</span> E-commerce</p>
+                            <h3>McAsia Food Corporation</h3>
+                            <p class="web-description">Developed a WooCommerce storefront using the Woodmart theme, WPBakery, and custom code.</p>
+                            <p class="web-tech"><strong>Technologies</strong> WordPress, WooCommerce, WPBakery, Woodmart</p>
+                            <p class="web-note">The live website has undergone changes since my involvement.</p>
+                            <a class="web-link" href="https://mcasiafoodtrade.ph" aria-label="Visit Website: McAsia Food Corporation">Visit Website <span aria-hidden="true">&nearr;</span></a>
+                        </div>
+                    </article>
                 </div>
-            </div>
 
-
-            <div class="project-categ-3">
-                <div class="project-section-nav-3">
-                    <div class="project-categ">
-                        <p class="web-dev">
-                            Website Development
-                        </p>
-                    </div>
+                <div class="web-compilation">
+                    <a class="web-link" href="https://drive.google.com/drive/folders/1h45-CzaSHhxIoZaxnIMvzbdca03GOfIH?usp=drive_link">View portfolio compilation <span aria-hidden="true">&nearr;</span></a>
                 </div>
-
-                <div id="section-gallery-7" class="section-gallery section-visible">
-                    <div class="section-container">
-                        <h4>McAsia Food Corporation</h4>
-                        <p>Developed with attention to detail, I utilized WordPress as the backbone of the site, using the power of WPbakery, the dynamic Woodmart theme, and some custom coding to bring the vision to life. An immersive online platform seamlessly integrated with WooCommerce, offering a user-friendly interface.</p>
-                        <div class="image-container web-photo">
-                            <a href="https://mcasiafoodtrade.ph"><img class="image-original" src="images/mcasia-snip.PNG" alt="McAsia Food Corporation"></a>
-                        </div>
-                    </div>
-                    <div class="section-container">
-                        <h4>SocialCode</h4>
-                        <p>A Website for a Digital Marketing
-Company. SocialCode help businesses
-big or small to get more leads and
-more sales online.</p>
-                        <div class="image-container web-photo">
-                            <a href="https://socialcode.net"><img class="image-original" src="images/SocialCode.PNG" alt="Social Code"></a>
-                        </div>
-                    </div>
-                    <div class="section-container">
-                        <h4>Youth Legal Service</h4>
-                        <p>Developed a website for a not-for-
-profit organisation. Provides free legal
-
-services to children and young people
-across Western Australia.</p>
-                        <div class="image-container web-photo">
-                            <a href="https://youthlegalserviceinc.com.au"><img class="image-original" src="images/YLS-snip.PNG" alt="Youth Legal Service"></a>
-                        </div>
-                    </div>
-                    <div class="section-container">
-                        <h4>H20 Restoration</h4>
-                        <p>A Website for a one-stop shop disaster recovery services.</p>
-                        <p>H2O Restoration is your one-stop shop for disaster recovery services. We specialize in water damage restoration, fire damage restoration, and mold remediation, providing expert services to restore your home to its pre-disaster condition quickly and efficiently.</p>
-                        <div class="image-container web-photo">
-                            <a href="https://restoreh2o.net/"><img class="image-original" src="images/restoreh20-snip.PNG" alt="H20 Restoration"></a>
-                        </div>
-                    </div>
-                    <div class="section-container">
-                        <h4>TechAbility</h4>
-                        <p>A Website for a technology consulting company. (ongoing project)</p>
-                        <p>TechAbility specialises in technology consulting for organisations with a passion for helping people.</p>
-                        <div class="image-container web-photo">
-                            <a href="https://techability.net.au/"><img class="image-original" src="images/TA-snip.PNG" alt="Ichthus Technology"></a>
-                        </div>
-                    </div>
-                    <div class="section-container">
-                        <h4>Pampanga Property Guide</h4>
-                        <p>A Website for a company offering properties in Pampanga. (ongoing project)</p>
-                        <p>PPG is dedicated to helping you find the perfect home and the best investment opportunities near Clark Pampanga. Whether you’re searching for a peaceful residence or a high-return property, we make the process simple and hassle-free.</p>
-                        <div class="image-container web-photo">
-                            <a href="https://pampangapropertyguide.com"><img class="image-original" src="images/ppg-snip.PNG" alt="Ichthus Technology"></a>
-                        </div>
-                    </div>                            
-                    <div class="section-container">
-                        <h4>Wedding Website</h4>
-                        <p>Designed with care and attention to detail, it encapsulates the essence of our journey towards forever. From sharing our story to facilitating RSVPs, every aspect reflects our commitment to creating cherished memories.</p>
-                        <div class="image-container web-photo">
-                            <a href="https://bit.ly/FnMWedding"><img class="image-original" src="images/weddingwebsite-snip.PNG" alt="FnM wedding"></a>
-                        </div>
-                    </div>                                              
-                </div>
-            </div>
-
-            <div class="link-to-portfolio">
-                <a href="https://drive.google.com/drive/folders/1h45-CzaSHhxIoZaxnIMvzbdca03GOfIH?usp=drive_link">
-                    <br>
-                    -- Click here to check out my portfolio compilation
-                    <i class="fa-solid fa-circle-right"></i>
-                </a>
             </div>
         </div>
     </section>
